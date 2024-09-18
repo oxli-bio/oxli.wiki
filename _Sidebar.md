@@ -1,49 +1,35 @@
 
-**[About](Home)**
+**[Home](home)**  
 
-<b>Installing Oxli</b>
+Installing Oxli  
+[Basic Setup](Installing-Oxli/basic-setup)  
+[For Developers](Installing-Oxli/for-developers)  
 
-- [Basic Setup](Installing-Oxli/Basic-Setup)
-- [For Developers](Installing-Oxli/For-Developers)
+Getting Started  
+[Getting Started](Getting-Started)  
 
+Counting Kmers  
+[Basic Counting](Counting-Kmers/basic-counting)  
+[Extracting from Files](Counting-Kmers/Extracting-from-files)  
+[Handling Bad Kmers](Counting-Kmers/Handling-Bad-Kmers)  
 
-<b>Getting Started</b>
+Looking up Counts  
+[Single Kmer Lookup](Looking-up-Counts/Single-Kmer-Lookup)  
+[Multiple Kmer Lookup](Looking-up-Counts/Multiple-Kmer-Lookup)  
 
-- [Getting Started](Getting-Started)
+Exploring Count Tables  
+[Iterating Records](Exploring-KmerCountTable-Objects/Iterating-Records)  
+[Attributes](Exploring-KmerCountTable-Objects/Attributes)  
 
+Set Operations  
+[Basic SetOps](Set-Operations/Basic-SetOps)  
+[Example: Calculate Jaccard](Set-Operations/Example-Calculate-Jaccard)  
 
-<b>Counting Kmers</b>
+Exporting Data  
+[Histo: Export Frequency Counts](Exporting-Data/Export-Frequency-Counts)  
+[Dump: Write Hash:Count Pairs](Exporting-Data/Dump-Hash-Count-Pairs)  
+[Save KmerCountTable](Exporting-Data/Save-KmerCountTable)  
+[Load KmerCountTable](Exporting-Data/Load-KmerCountTable)  
 
-- [Basic Counting](Counting-Kmers/Basic-Counting)
-- [Extracting from Files](Counting-Kmers/Extracting-from-files)
-- [Handling Bad Kmers](Counting-Kmers/Handling-Bad-Kmers)
-
-
-<b>Looking up Counts</b>
-
-- [Single Kmer Lookup](Looking-up-Counts/Single-Kmer-Lookup)
-- [Multiple Kmer Lookup](Looking-up-Counts/Multiple-Kmer-Lookup)
-
-
-<b>Exploring Count Tables</b>
-
-- [Iterating Records](Exploring-KmerCountTable-Objects/Iterating-Records)
-- [Attributes](Exploring-KmerCountTable-Objects/Attributes)
-
-
-<b>Set Operations</b>
-
-- [Basic SetOps](Set-Operations/Basic-SetOps)
-- [Example: Calculate Jaccard](Set-Operations/Example-Calculate-Jaccard)
-
-
-<b>Exporting Data</b>
-
-- [Histo: Export Frequency Counts](Exporting-Data/Export-Frequency-Counts)
-- [Dump: Write Hash:Count Pairs](Exporting-Data/Dump-Hash-Count-Pairs)
-- [Save KmerCountTable](Exporting-Data/Save-KmerCountTable)
-- [Load KmerCountTable](Exporting-Data/Load-KmerCountTable)
-
-<b>F.A.Q</b>
-
-- [Frequently Asked Questions](FAQ/Frequently-Asked-Questions)
+F.A.Q  
+[Frequently Asked Questions](FAQ/Frequently-Asked-Questions)  
