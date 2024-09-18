@@ -1,5 +1,5 @@
-### Home
-[Home](Home.md)
+
+[About](Home.md)
 
 <details>
 <summary>Installing Oxli</summary>
@@ -59,5 +59,7 @@
 
 </details>
 
-### FAQ
+<details>
+<summary>F.A.Q</summary>
 - [Frequently Asked Questions](FAQ/Frequently-Asked-Questions)
+</details>
