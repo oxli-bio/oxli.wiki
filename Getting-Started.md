@@ -1,5 +1,3 @@
-# Getting Started
-
 This page provides a quick guide to getting started with the Oxli Python API.
 
 ```python

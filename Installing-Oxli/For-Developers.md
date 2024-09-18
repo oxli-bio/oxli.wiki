@@ -1,5 +1,3 @@
-# For Developers
-
 Install in developer mode.
 
 ```bash
