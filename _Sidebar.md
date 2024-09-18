@@ -1,35 +1,34 @@
-## About
-[About](About)
+[Home](Home.md)
 
 ## Installing Oxli
-[Basic Setup](Installing-Oxli/Basic-Setup.md)
-[For Developers](Installing-Oxli/For-Developers)
+- [Basic Setup](Installing-Oxli/Basic-Setup.md)
+- [For Developers](Installing-Oxli/For-Developers)
 
 ## Getting Started
-[Getting Started](Getting-Started)
+- [Getting Started](Getting-Started)
 
 ## Counting Kmers
-[Basic Counting](Counting-Kmers/Basic-Counting)
-[Extracting from Files](Counting-Kmers/Extracting-from-files)
-[Handling Bad Kmers](Counting-Kmers/Handling-Bad-Kmers)
+- [Basic Counting](Counting-Kmers/Basic-Counting)
+- [Extracting from Files](Counting-Kmers/Extracting-from-files)
+- [Handling Bad Kmers](Counting-Kmers/Handling-Bad-Kmers)
 
 ## Looking up Counts
-[Single Kmer Lookup](Looking-up-Counts/Single-Kmer-Lookup)
-[Multiple Kmer Lookup](Looking-up-Counts/Multiple-Kmer-Lookup)
+- [Single Kmer Lookup](Looking-up-Counts/Single-Kmer-Lookup)
+- [Multiple Kmer Lookup](Looking-up-Counts/Multiple-Kmer-Lookup)
 
 ## Exploring KmerCountTable Objects
-[Iterating Records](Exploring-KmerCountTable-Objects/Iterating-Records)
-[Attributes](Exploring-KmerCountTable-Objects/Attributes)
+- [Iterating Records](Exploring-KmerCountTable-Objects/Iterating-Records)
+- [Attributes](Exploring-KmerCountTable-Objects/Attributes)
 
 ## Set Operations
-[Basic SetOps](Set-Operations/Basic-SetOps)
-[Example: Calculate Jaccard](Set-Operations/Example-Calculate-Jaccard)
-
+- [Basic SetOps](Set-Operations/Basic-SetOps)
+- [Example: Calculate Jaccard](Set-Operations/Example-Calculate-Jaccard)
+ 
 ## Exporting Data
-[Histo: Export Frequency Counts](Exporting-Data/Export-Frequency-Counts)
-[Dump: Write Hash:Count Pairs](Exporting-Data/Dump-Hash-Count-Pairs)
-[Save KmerCountTable](Exporting-Data/Save-KmerCountTable)
-[Load KmerCountTable](Exporting-Data/Load-KmerCountTable)
+- [Histo: Export Frequency Counts](Exporting-Data/Export-Frequency-Counts)
+- [Dump: Write Hash:Count Pairs](Exporting-Data/Dump-Hash-Count-Pairs)
+- [Save KmerCountTable](Exporting-Data/Save-KmerCountTable)
+- [Load KmerCountTable](Exporting-Data/Load-KmerCountTable)
 
 ## FAQ
-[Frequently Asked Questions](FAQ/Frequently-Asked-Questions)
+- [Frequently Asked Questions](FAQ/Frequently-Asked-Questions)
