@@ -1,1 +1,0 @@
-Methods for querying the KmerCountTable
