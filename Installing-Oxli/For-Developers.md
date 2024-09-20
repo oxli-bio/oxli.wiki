@@ -8,7 +8,7 @@ git clone git@github.com:dib-lab/oxli.git && cd oxli
 mamba env create -f environment.yml -n oxli
 
 # Install in development mode
-pip install -e .[test]
+pip install -e '.[test]'
 ```
 
 ```bash
