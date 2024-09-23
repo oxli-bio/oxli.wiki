@@ -21,7 +21,7 @@ git checkout -b dev_new_feature
 # Check formatting
 cargo fmt
 
-# Build 
+# Build and install python module
 maturin develop
 
 # Run tests
