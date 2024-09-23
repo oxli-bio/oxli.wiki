@@ -16,6 +16,11 @@
 [Single Kmer Lookup](Single-Kmer-Lookup)  
 [Multiple Kmer Lookup](Multiple-Kmer-Lookup)  
 
+**Removing Records**
+[Remove Kmers](Remove-Kmers)
+[Abundance Filtering](Abundance-Filtering)
+
+
 **Exploring Count Tables**  
 [Iterating Records](Iterating-Records)  
 [Attributes](Attributes)  
