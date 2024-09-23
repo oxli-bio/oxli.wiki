@@ -1,47 +1,54 @@
 This page provides a quick guide to getting started with the Oxli Python API.
 
+Initialise a new `KmerCountTable`
+
 ```python
 # Import oxli
-import oxli 
+from oxli import KmerCountTable
 
 # Create new count table
-kct = oxli.KmerCountTable(ksize=4) # Count 4-mers
+kct = KmerCountTable(ksize=4) # Count 4-mers
+```
+Adding k-mer counts.
 
-# Add single kmer with count()
+```python
+# Add single k-mer with count()
 kct.count("AAAA")
-#>>> 1
+>>> 1
 
 # Increment count
 kct.count("AAAA")
-#>>> 2
+>>> 2
 
 # Forward and Reverse compliment counted together
 kct.count("TTTT")
-#>>> 3
+>>> 3
 
-# Add many kmers from a longer sequence with consume
+# Add many k-mers from a longer sequence with consume
 kct.consume("GGGGGGGGGG") # 7 x 4-mers of 'GGGG'
 ```
 
-Lookup counts by kmer
+Lookup counts by k-mer.
+
 ```python
 # Retrieve kmer counts
 kct.get('GGGG') # Count for GGGG/CCCC
-#>>> 7
+>>> 7
 kct.get('AAAA') #Count for AAAA/TTTT
-#>>> 3
+>>> 3
 ```
 
-Extracting kmers from files.
+Extracting k-mers from files.
 
 ```python
 # Screed for FASTA/FASTQ parsing
 import screed
 
 # Create new table
-counts = oxli.KmerCountTable(ksize=4)
+counts = KmerCountTable(ksize=21)
 
-# Read fasta records and extract kmers
-for record in screed.open('example.fa'):
+# Read fasta records and extract k-mers
+for record in screed.open('doc/example.fa'):
     counts.consume(record.sequence)
+>>> 349910
 ```
