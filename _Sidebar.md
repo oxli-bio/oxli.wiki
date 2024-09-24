@@ -27,13 +27,11 @@
 
 **Set Operations**  
 [Basic SetOps](Basic-SetOps)  
-[Example: Calculate Jaccard](Example-Calculate-Jaccard)  
 
 **Exporting Data**  
 [Histo: Export Frequency Counts](Export-Frequency-Counts)  
 [Dump: Write Hash:Count Pairs](Dump-Hash-Count-Pairs)  
-[Save KmerCountTable](Save-KmerCountTable)  
-[Load KmerCountTable](Load-KmerCountTable)  
+[Save and Load KmerCountTables](Serialize-KmerCountTable)  
 
 **F.A.Q**  
 [Frequently Asked Questions](Frequently-Asked-Questions)  
